@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/cameras.js":    { "runtime": "nodejs18.x", "memory": 256 },
+    "api/routeproxy.js": { "runtime": "nodejs18.x", "memory": 256 },
+    "api/geocode.js":    { "runtime": "nodejs18.x", "memory": 256 }
+  }
+}
