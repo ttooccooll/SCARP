@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "api/cameras.js":              { "runtime": "nodejs18.x", "memory": 256 },
+    "api/routeproxy.js":          { "runtime": "nodejs18.x", "memory": 256 },
+    "api/geocode.js":             { "runtime": "nodejs18.x", "memory": 256 },
+    "api/cameras-meta.js":        { "runtime": "nodejs18.x", "memory": 64  },
+    "api/cron/update-cameras.js": { "runtime": "nodejs18.x", "memory": 512 }
+  },
+  "crons": [
+    {
+      "path":  "/api/cron/update-cameras",
+      "schedule": "0 0 * * 0"
+    }
+  ]
+}
